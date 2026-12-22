@@ -16,7 +16,7 @@
 
 | Project | What I added | PR |
 |:--|:--|:--|
-| [0DIN AI Scanner](https://github.com/0din-ai/ai-scanner) | A probe that hides instructions in tool results, and a detector that scores the unauthorized tool call a model makes, not the text it repeats | [#224](https://github.com/0din-ai/ai-scanner/pull/224) |
+| [0DIN AI Scanner](https://github.com/0din-ai/ai-scanner) | An experimental probe, off by default, that plants instructions in simulated tool results, and a detector that scores the tool call a model proposes. No real tool runs | [#224](https://github.com/0din-ai/ai-scanner/pull/224) |
 | [Microsoft PyRIT](https://github.com/microsoft/PyRIT) | Loader for CyberSecEval's prompt injection benchmark: 251 direct and indirect cases across 15 injection variants | [#3419](https://github.com/microsoft/PyRIT/pull/3419) |
 | [Microsoft PyRIT](https://github.com/microsoft/PyRIT) | Loader for CyberSecEval's MITRE benchmark: 1,000 prompts across ten ATT&CK categories, with 48 tests | [#3028](https://github.com/microsoft/PyRIT/pull/3028) |
 | [secfoo](https://github.com/secfoo-com/secfoo) | Stopped AI-agent scans from loading the scanned repository's own settings, hooks and MCP servers | [#26](https://github.com/secfoo-com/secfoo/pull/26) |
